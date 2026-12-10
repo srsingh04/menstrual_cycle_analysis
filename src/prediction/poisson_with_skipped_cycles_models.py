@@ -27,7 +27,7 @@ from aux_functions import *
 
 ## Global variables
 # Memory allocation limit
-max_memory_in_bytes=32*np.power(1024,3) # 32 GiB
+max_memory_in_bytes=32*1024**3 # 32 GiB
 
 ## Class definition
 # Hierarchical poisson model with latent skipped report variable for observed cycle lengths

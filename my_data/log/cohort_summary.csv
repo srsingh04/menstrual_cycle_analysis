@@ -1,0 +1,10 @@
+statistic,value
+Users,134
+Cycles,1610
+Cycles per user,"12.01 ± 6.50, median 12.00 (n=134)"
+Cycle length (days),"29.27 ± 3.86, median 28.50 (n=1610)"
+Within-user SD of cycle length (days),"2.55 ± 1.44, median 2.23 (n=134)"
+Median cycle length difference per user (days),"2.51 ± 1.59, median 2.00 (n=134)"
+Menses length (days),"5.23 ± 1.26, median 5.00 (n=1606)"
+Age (years),"31.23 ± 5.59, median 31.00 (n=114)"
+BMI,"25.26 ± 5.58, median 24.36 (n=106)"

@@ -1,0 +1,20 @@
+{
+  "source_file": "raw_menstrual_data.csv",
+  "min_cycles_per_user": 3,
+  "raw_rows": 1665,
+  "raw_columns": 80,
+  "raw_users": 159,
+  "users_missing_age": 21,
+  "users_missing_bmi": 31,
+  "duplicate_rows_removed": 16,
+  "users_with_numbering_gaps": 0,
+  "cycles_outside_15_90_days_removed": 0,
+  "cycles_flagged_menses_gt_10_days": 2,
+  "ovulation_days_out_of_range_set_missing": 0,
+  "users_after_cleaning": 159,
+  "cycles_after_cleaning": 1649,
+  "cohort_users": 134,
+  "cohort_cycles": 1610,
+  "users_removed_too_few_cycles": 25,
+  "cycles_removed_too_few_cycles": 39
+}
