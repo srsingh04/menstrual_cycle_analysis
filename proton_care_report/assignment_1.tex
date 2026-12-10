@@ -40,7 +40,7 @@
 % Set up the header and footer
 \pagestyle{fancy}
 \lhead{\hmwkAuthorName} % Top left header
-\chead{\hmwkClass\ (\hmwkClassInstructor\ \hmwkClassTime): \hmwkTitle} % Top center header
+\chead{\hmwkClass: \hmwkShortTitle} % Top center header
 \rhead{\firstxmark} % Top right header
 \lfoot{\lastxmark} % Bottom left footer
 \cfoot{} % Bottom center footer
@@ -97,11 +97,12 @@
 %	NAME AND CLASS SECTION
 %----------------------------------------------------------------------------------------
 
-\newcommand{\hmwkTitle}{  } % Assignment title
-% \newcommand{\hmwkDueDate}{Monday,\ January\ 1,\ 2012} % Due date
-\newcommand{\hmwkClass}{BIO\ 101} % Course/class
-% \newcommand{\hmwkClassTime}{10:30am} % Class/lecture time
-\newcommand{\hmwkClassInstructor}{Proton Care Assignment} % Teacher/lecturer
+\newcommand{\hmwkTitle}{Predicting the Next Period Start Date When Logs Are Forgotten} % Report title
+\newcommand{\hmwkSubtitle}{Reproducing and evaluating the hierarchical Poisson model with skipped cycles\\(Li et al., \textit{JAMIA}, 2022)} % Subtitle
+\newcommand{\hmwkShortTitle}{Next-cycle prediction with skipped cycles} % Short title for the page header
+\newcommand{\hmwkClass}{Proton Care} % Organisation
+\newcommand{\hmwkClassInstructor}{Machine Learning Internship: Take-home Assignment} % Assignment name
+\newcommand{\hmwkDate}{10 December 2026} % Submission date (or use \today)
 \newcommand{\hmwkAuthorName}{Srushti Singh} % Your name
 
 %----------------------------------------------------------------------------------------
@@ -109,15 +110,15 @@
 %----------------------------------------------------------------------------------------
 
 \title{
-\vspace{2in}
-\textmd{\textbf{\hmwkClass:\ \hmwkTitle}}\\
-\normalsize\vspace{0.1in}\small{Due\ on\ \hmwkDueDate}\\
-\vspace{0.1in}\large{\textit{\hmwkClassInstructor\ \hmwkClassTime}}
-\vspace{3in}
+\vspace{1.5in}
+\textmd{\textbf{\hmwkTitle}}\\
+\vspace{0.15in}\large{\hmwkSubtitle}\\
+\vspace{0.4in}\large{\textit{\hmwkClass\ \textendash\ \hmwkClassInstructor}}
+\vspace{2.5in}
 }
 
 \author{\textbf{\hmwkAuthorName}}
-\date{} % Insert date here if you want it to appear below your name
+\date{\hmwkDate}
 
 %----------------------------------------------------------------------------------------
 
